@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}Tutorial Home - Python Tutorial{% endblock %}
+
+{% block content %}
+<div style="max-width: 800px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 2rem;">
+        <h2>Welcome to Your Python Tutorial!</h2>
+        <p style="color: #666; margin: 1rem 0;">
+            Logged in as: <strong>{{ email }}</strong>
+        </p>
+    </div>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0;">
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: 10px; text-align: center;">
+            <h3 style="color: #2c3e50; margin-bottom: 1rem;">📚 Python Concepts</h3>
+            <p style="color: #666; margin-bottom: 1.5rem;">
+                Explore 20 fundamental Python concepts with detailed explanations and examples.
+            </p>
+            <a href="{{ url_for('concepts') }}" class="btn btn-primary">
+                Start Learning Concepts
+            </a>
+        </div>
+        
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: 10px; text-align: center;">
+            <h3 style="color: #2c3e50; margin-bottom: 1rem;">💻 Practice Exercises</h3>
+            <p style="color: #666; margin-bottom: 1.5rem;">
+                Apply your knowledge with 6 hands-on exercises and real-world projects.
+            </p>
+            <a href="{{ url_for('exercises') }}" class="btn btn-success">
+                Start Practicing
+            </a>
+        </div>
+    </div>
+    
+    <div style="background: #e8f4f8; padding: 2rem; border-radius: 10px; margin: 2rem 0;">
+        <h3 style="color: #2c3e50; margin-bottom: 1rem;">🎯 Learning Path</h3>
+        <ol style="color: #555; line-height: 1.8;">
+            <li><strong>Basics:</strong> Variables, data types, operators</li>
+            <li><strong>Control Flow:</strong> Conditionals and loops</li>
+            <li><strong>Functions:</strong> Definition, parameters, scope</li>
+            <li><strong>Data Structures:</strong> Lists, dictionaries, sets, tuples</li>
+            <li><strong>Object-Oriented Programming:</strong> Classes, inheritance, polymorphism</li>
+            <li><strong>File Operations:</strong> Reading, writing, file management</li>
+            <li><strong>Error Handling:</strong> Try/except blocks, custom exceptions</li>
+            <li><strong>Advanced Topics:</strong> Decorators, generators, context managers</li>
+        </ol>
+    </div>
+    
+    <div style="background: #fff3cd; padding: 1.5rem; border-radius: 10px; margin: 2rem 0;">
+        <h4 style="color: #856404; margin-bottom: 0.5rem;">💡 Pro Tip</h4>
+        <p style="color: #856404; margin: 0;">
+            Work through the concepts first, then apply your knowledge with the exercises. 
+            Each section builds upon the previous one for optimal learning.
+        </p>
+    </div>
+    
+    <div style="text-align: center; margin-top: 3rem;">
+        <p style="color: #666; margin-bottom: 1rem;">
+            Your access token (save this for future access):
+        </p>
+        <code style="background: #f1f1f1; padding: 8px 12px; border-radius: 5px; font-family: monospace; color: #333;">
+            {{ session.access_token }}
+        </code>
+    </div>
+</div>
+{% endblock %}

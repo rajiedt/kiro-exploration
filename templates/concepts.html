@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block title %}Python Concepts - Python Tutorial{% endblock %}
+
+{% block content %}
+<div style="max-width: 900px; margin: 0 auto;">
+    <h2 style="text-align: center; margin-bottom: 2rem;">📚 Python Concepts Reference</h2>
+    
+    <div style="background: #e8f4f8; padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem;">
+        <p style="text-align: center; color: #2c3e50; margin: 0;">
+            <strong>Interactive Learning:</strong> Run the concepts file locally to see live examples and outputs.
+        </p>
+    </div>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+        <div class="concept-card" style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #3498db;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">1-4: Fundamentals</h4>
+            <ul style="color: #666; line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                <li>Variables and Data Types</li>
+                <li>Operators and Expressions</li>
+                <li>Input/Output Operations</li>
+                <li>String Manipulation</li>
+            </ul>
+        </div>
+        
+        <div class="concept-card" style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #27ae60;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">5-8: Control Flow</h4>
+            <ul style="color: #666; line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                <li>Conditional Statements</li>
+                <li>Loops (for, while)</li>
+                <li>Loop Control (break, continue)</li>
+                <li>Nested Structures</li>
+            </ul>
+        </div>
+        
+        <div class="concept-card" style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #e74c3c;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">9-12: Data Structures</h4>
+            <ul style="color: #666; line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                <li>Lists and List Methods</li>
+                <li>Tuples and Sets</li>
+                <li>Dictionaries</li>
+                <li>Data Structure Operations</li>
+            </ul>
+        </div>
+        
+        <div class="concept-card" style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #f39c12;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">13-16: Functions & OOP</h4>
+            <ul style="color: #666; line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                <li>Function Definition</li>
+                <li>Parameters and Arguments</li>
+                <li>Classes and Objects</li>
+                <li>Inheritance and Methods</li>
+            </ul>
+        </div>
+        
+        <div class="concept-card" style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #9b59b6;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">17-20: Advanced Topics</h4>
+            <ul style="color: #666; line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                <li>File Operations</li>
+                <li>Error Handling</li>
+                <li>Modules and Packages</li>
+                <li>Decorators & Context Managers</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div style="background: #fff3cd; padding: 2rem; border-radius: 10px; margin: 2rem 0;">
+        <h3 style="color: #856404; margin-bottom: 1rem;">🚀 How to Use the Concepts File</h3>
+        <div style="color: #856404;">
+            <p style="margin-bottom: 1rem;">To get the most out of the Python concepts tutorial:</p>
+            <ol style="line-height: 1.8; padding-left: 1.5rem;">
+                <li>Download or clone the repository to your local machine</li>
+                <li>Open a terminal/command prompt in the project directory</li>
+                <li>Run: <code style="background: rgba(0,0,0,0.1); padding: 2px 6px; border-radius: 3px;">python python_concepts_practice.py</code></li>
+                <li>Follow along with the output and examine the code</li>
+                <li>Modify examples to experiment and deepen understanding</li>
+            </ol>
+        </div>
+    </div>
+    
+    <div style="background: #d4edda; padding: 2rem; border-radius: 10px; margin: 2rem 0;">
+        <h3 style="color: #155724; margin-bottom: 1rem;">📖 Code Structure</h3>
+        <p style="color: #155724; margin-bottom: 1rem;">
+            Each concept section includes:
+        </p>
+        <ul style="color: #155724; line-height: 1.8; padding-left: 1.5rem;">
+            <li><strong>Clear explanations</strong> of the concept and syntax</li>
+            <li><strong>Multiple examples</strong> from basic to advanced usage</li>
+            <li><strong>Practical demonstrations</strong> with real-world applications</li>
+            <li><strong>Best practices</strong> and common pitfalls to avoid</li>
+            <li><strong>Interactive output</strong> you can see when running the code</li>
+        </ul>
+    </div>
+    
+    <div style="text-align: center; margin-top: 3rem;">
+        <a href="{{ url_for('exercises') }}" class="btn btn-success" style="font-size: 1.1rem; padding: 12px 24px;">
+            Ready to Practice? Try the Exercises →
+        </a>
+    </div>
+</div>
+{% endblock %}

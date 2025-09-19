@@ -1,0 +1,12 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# Optional database drivers (install as needed)
+# MySQL support
+mysql-connector-python>=8.0.33
+
+# PostgreSQL support  
+psycopg2-binary>=2.9.5
+
+# Alternative PostgreSQL driver
+# psycopg2>=2.9.5
